@@ -85,8 +85,7 @@
 9 (ja)|
 |43|75|"Dictionary Lookup":https://github.com/ardiman/userChrome.js/tree/master/dictionarylookup|Kümmert sich um Übersetzungen und Wörterbuch EN-DE und umgekehrt (natürlich auch andere) über die TU Chemnitz, sowie um eine Suche bei Wikipedia|8 (ja)
 9 (ja)|
-|44|122|"Direct Link":https://github.com/ardiman/userChrome.js/tree/master/directlink|Das Hauptkontextmenü bekommt einen neuen Eintrag "Direkt Link" mit einem Untermenü spendiert. Nach dem Markieren eines Wortes wird dieses nach dem Befehl "Öffnen" 
-automatisch zu einem Url umgewandelt und als solcher im neuen Tab geöffnet.|8 (ja)
+|44|122|"Direct Link":https://github.com/ardiman/userChrome.js/tree/master/directlink|Das Hauptkontextmenü bekommt einen neuen Eintrag "Direkt Link" mit einem Untermenü spendiert. Nach dem Markieren eines Wortes wird dieses nach dem Befehl "Öffnen" automatisch zu einem Url umgewandelt und als solcher im neuen Tab geöffnet.|8 (ja)
 9 (ja)|
 |45|4|"Downloads and History in Tabs":https://github.com/ardiman/userChrome.js/tree/master/dmhisttab|Öffnet den Download-, Chronik- und Lesezeichenmanager wahlweise als Tab im Vorder- oder Hintergrund bzw. als Fenster.|8 (ja)
 9 (ja)|
@@ -160,8 +159,7 @@ automatisch zu einem Url umgewandelt und als solcher im neuen Tab geöffnet.|8 (
 9 (ja)|
 |80|121|"Live IP-Address":https://github.com/ardiman/userChrome.js/tree/master/liveipaddress|Zeigt die IP-Adresse in der Status-/Addonbar an. Die IP Anzeige besitzt ein Kontextmenü zum Aktualisieren und Setzen des Update-Intervalls. Das Intervall ist auf 16 Minuten voreingestellt. Im Menü "Extras" gibt es auch ein Menü dazu und die Möglichkeit die IP zu kopieren.|8 (ja)
 9 (ja)|
-|81|133|"Locator":https://github.com/ardiman/userChrome.js/tree/master/locator|Damit kann man nach Orten etc. via Google Maps suchen lassen. Außerdem kann man einen festen Standardort festlegen, den man natürlich beliebig verändern kann. Wird 
-kein Ort, Adresse, etc. zum Suchen markiert, sucht Google Maps nach dem Klick auf "Im Tab öffnen" den vorher festgelegten Standort.|8 (ja)
+|81|133|"Locator":https://github.com/ardiman/userChrome.js/tree/master/locator|Damit kann man nach Orten etc. via Google Maps suchen lassen. Außerdem kann man einen festen Standardort festlegen, den man natürlich beliebig verändern kann. Wird kein Ort, Adresse, etc. zum Suchen markiert, sucht Google Maps nach dem Klick auf "Im Tab öffnen" den vorher festgelegten Standort.|8 (ja)
 9 (ja)|
 |82|60|"Memory Monitor Mod":https://github.com/ardiman/userChrome.js/tree/master/memorymonitormod|Dieses Skript erstellt eine kleine Anzeige in der Statusbar, die über den momentanen Speicherverbrauch des Browsers informiert.|8 (ja)
 9 (ja)|
@@ -171,8 +169,7 @@ kein Ort, Adresse, etc. zum Suchen markiert, sucht Google Maps nach dem Klick au
 9 (ja)|
 |85|176|"Mouse Gestures":https://github.com/ardiman/userChrome.js/tree/master/mousegestures|Dieses Skript ermöglicht die Benutzung von Mausgesten und erübrigt somit den Einsatz der üblichen Erweiterungen.|8 (ja)
 9 (ja)|
-|86|163|"Mouse Scroll":https://github.com/ardiman/userChrome.js/tree/master/mousescroll|Man berührt mit dem Mauszeiger kurz den Scrollbarbereich und die automatische Scrollfunktion mit der Mausbewegung ist aktiviert. Mit einem Rechtsklick erscheint ein 
-"Javascript-Bild" neben dem Zeiger mit "Hoch und Runter".|8 (ja)
+|86|163|"Mouse Scroll":https://github.com/ardiman/userChrome.js/tree/master/mousescroll|Man berührt mit dem Mauszeiger kurz den Scrollbarbereich und die automatische Scrollfunktion mit der Mausbewegung ist aktiviert. Mit einem Rechtsklick erscheint ein "Javascript-Bild" neben dem Zeiger mit "Hoch und Runter".|8 (ja)
 9 (ja)|
 |87|172|"Movable Firefox Button":https://github.com/ardiman/userChrome.js/tree/master/movablefirefoxbutton|Der Appmenü-Button wird hiermit auf ein kleines Firefox-Icon reduziert und standardmäßig immer eingeblendet, egal ob die Menüleiste ein -oder ausgeblendet ist.|8 (ja)
 9 (ja)|
