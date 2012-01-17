@@ -1,4 +1,4 @@
-﻿|_. #1|_. #2|_. Url|_. Kurzbeschreibung|_. Firefox|
+|_. #1|_. #2|_. Url|_. Kurzbeschreibung|_. Firefox|
 |1|115|"About Config Button":https://github.com/ardiman/userChrome.js/tree/master/aboutconfigbutton|Erstellt einen Button in der Menüleiste zum Öffnen von about:config in einem neuen Tab.|8 (ja)
 9 (ja)|
 |2|164|"AboutPluginsButton":https://github.com/ardiman/userChrome.js/tree/master/aboutpluginsbutton|Dieses Skript fügt in der Menüleiste einen Button hinzu, über welchen about:plugins in einem neuen Tab geöffnet wird.|8 (ja)
