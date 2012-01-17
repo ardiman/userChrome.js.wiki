@@ -1,4 +1,4 @@
-|_. #1|_. #2|_. Url|_. Kurzbeschreibung|_. Firefox|
+﻿|_. #1|_. #2|_. Url|_. Kurzbeschreibung|_. Firefox|
 |1|115|"About Config Button":https://github.com/ardiman/userChrome.js/tree/master/aboutconfigbutton|Erstellt einen Button in der Menüleiste zum Öffnen von about:config in einem neuen Tab.|8 (ja)
 9 (ja)|
 |2|164|"AboutPluginsButton":https://github.com/ardiman/userChrome.js/tree/master/aboutpluginsbutton|Dieses Skript fügt in der Menüleiste einen Button hinzu, über welchen about:plugins in einem neuen Tab geöffnet wird.|8 (ja)
@@ -15,7 +15,7 @@
 9 (ja)|
 |8|1|"AutoCopy":https://github.com/ardiman/userChrome.js/tree/master/autocopy|Mit der Maus markierter Text auf einer Webseite wird automatisch in die Zwischenablage übernommen.|8 (ja)
 9 (ja)|
-|9|55|"AutoCopy in Searchbar":https://github.com/ardiman/userChrome.js/tree/master/autocopyinsearchbar|Mit der Maus markierter Text auf einer Webseite wird automatisch in die Zwischenablage uebernommen und in der Searchbar eingetragen.|8 (ja)
+|9|55|"AutoCopy in Searchbar":https://github.com/ardiman/userChrome.js/tree/master/autocopyinsearchbar|Mit der Maus markierter Text auf einer Webseite wird automatisch in die Zwischenablage übernommen und in der Searchbar eingetragen.|8 (ja)
 9 (ja)|
 |10|29|"AutoPopup":https://github.com/ardiman/userChrome.js/tree/master/autopopup|Alle Menüs in der Menüzeile, Add-on-Popups, Lesezeichenmenü etc. öffnen automatisch beim Befahren mit dem Mauszeiger.|8 (ja)
 9 (ja)|
@@ -209,7 +209,7 @@
 9 (ja)|
 |105|56|"Popup Url":https://github.com/ardiman/userChrome.js/tree/master/popupurl|Zeigt beim Mouseover die Zieladresse eines Links in einem Tooltip.|8 (ja)
 9 (ja)|
-|106|63|"Prefbuttons":https://github.com/ardiman/userChrome.js/tree/master/prefbuttons|Die kleinen Buttons für Ein-/Ausschalten von JavaScript, Bilder, Plugins, usw. sitzen mit diesem Script unten mittig in einer eigenen Leiste.|8 (ja)
+|106|63|"Prefbuttons":https://github.com/ardiman/userChrome.js/tree/master/prefbuttons|Die kleinen Buttons für Ein-/Ausschalten von JavaScript, Bilder, Plugins, usw. sitzen mit diesem Skript unten mittig in einer eigenen Leiste.|8 (ja)
 9 (ja)|
 |107|168|"Preferences Button":https://github.com/ardiman/userChrome.js/tree/master/preferencesbutton|Erstellt einen Button in der Menüleiste zum schnellen Zugriff auf die Firefox-Einstellungen.|8 (ja)
 9 (ja)|
