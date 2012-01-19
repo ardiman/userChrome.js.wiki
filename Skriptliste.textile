@@ -135,239 +135,247 @@
 9 (ja)|
 |68|161|"Fish Eye Tabs":https://github.com/ardiman/userChrome.js/tree/master/fisheyetabs|Wenn man viele Tabs offen hat, werden sie in der Tabbar so zusammen gequetscht, dass man nur noch ca. die Hälfte des Tabtitels lesen kann. Mit diesem Skript kann man sich den jeweiligen Tab mit dem Mauszeiger in der Tabbar quasi ran zoomen, bis der Tab seine volle Breite erreicht hat.|8 (ja)
 9 (ja)|
-|69|106|"Google Image Search":https://github.com/ardiman/userChrome.js/tree/master/googleimagesearch|Es gibt einen neuen Eintrag im Hauptkontextmenü "Google-Bildersuche". Bei einem Klick darauf über einem Bild, wird danach direkt bei Google gesucht.|8 (ja)
+|69|195|"Focus To Left On Tab Close eval":https://github.com/ardiman/userChrome.js/tree/master/focustoleftontabcloseeval|Wird der aktive Tab geschlossen (egal wie), wechselt der Fokus mit diesem Skript automatisch auf den linken Nachbartab.|8 (ja)
 9 (ja)|
-|70|13|"Google Search Service Pack":https://github.com/ardiman/userChrome.js/tree/master/googleservicepack|Verändert das Aussehen der Google-Suchergebnisse (Favicon, Thumbnails etc.).|8 (ja)
+|70|196|"Focus To Right On Tab Close eval":https://github.com/ardiman/userChrome.js/tree/master/focustorightontabcloseeval|Wird der aktive Tab geschlossen (egal wie), wechselt der Fokus mit diesem Skript automatisch auf den rechten Nachbartab.|8 (ja)
 9 (ja)|
-|71|100|"Grab Scroll":https://github.com/ardiman/userChrome.js/tree/master/grabscroll|Das Skript bringt ein komplettes Einstellungs-Menü unter "Extras" und einen kleinen Button in der Statusbar zum schnellen Ein-/Ausschalten mit. Damit wird die Scrollfunktion mithilfe einer beliebigen Maustaste gesteuert.|8 (ja)
+|71|106|"Google Image Search":https://github.com/ardiman/userChrome.js/tree/master/googleimagesearch|Es gibt einen neuen Eintrag im Hauptkontextmenü "Google-Bildersuche". Bei einem Klick darauf über einem Bild, wird danach direkt bei Google gesucht.|8 (ja)
 9 (ja)|
-|72|140|"Hard Refresh":https://github.com/ardiman/userChrome.js/tree/master/hardrefresh|Mit diesem Skript kann man aus dem Hauptkontextmenü heraus die Seiten nach der Key Methode Strg+F5, also nicht aus dem Cache heraus, sondern komplett neu aktualisieren.|8 (ja)
+|72|13|"Google Search Service Pack":https://github.com/ardiman/userChrome.js/tree/master/googleservicepack|Verändert das Aussehen der Google-Suchergebnisse (Favicon, Thumbnails etc.).|8 (ja)
 9 (ja)|
-|73|162|"Hide Scrollbar":https://github.com/ardiman/userChrome.js/tree/master/hidescrollbar|Als Basis dient hier das Originalskript und die modifizierte Version des Skriptes SmartScrollbar. Die CSS Basis ist ein alter Stylishcode, der aus welchen  Gründen auch immer bis jetzt auch nur über Stylish im Firefox verarbeitet werden konnte. Wie der Name unschwer erkennen lässt, werden mit diesem Skript die Scrollbars im Firefox ausgeblendet.|8 (ja)
+|73|100|"Grab Scroll":https://github.com/ardiman/userChrome.js/tree/master/grabscroll|Das Skript bringt ein komplettes Einstellungs-Menü unter "Extras" und einen kleinen Button in der Statusbar zum schnellen Ein-/Ausschalten mit. Damit wird die Scrollfunktion mithilfe einer beliebigen Maustaste gesteuert.|8 (ja)
 9 (ja)|
-|74|114|"History Appbutton":https://github.com/ardiman/userChrome.js/tree/master/historyappbutton|Beim aktivierten Appbutton bekommt der Firefox auf der rechten Seite der Titlebar einen Chronik Appbutton mit dem entsprechenden Menüpopup spendiert.|8 (ja)
+|74|140|"Hard Refresh":https://github.com/ardiman/userChrome.js/tree/master/hardrefresh|Mit diesem Skript kann man aus dem Hauptkontextmenü heraus die Seiten nach der Key Methode Strg+F5, also nicht aus dem Cache heraus, sondern komplett neu aktualisieren.|8 (ja)
 9 (ja)|
-|75|139|"History Disable Button":https://github.com/ardiman/userChrome.js/tree/master/historydisablebutton|Mit diesem Schloss-Button in der Menüleiste kann man die Chronik vorübergehend deaktivieren.|8 (ja)
+|75|162|"Hide Scrollbar":https://github.com/ardiman/userChrome.js/tree/master/hidescrollbar|Als Basis dient hier das Originalskript und die modifizierte Version des Skriptes SmartScrollbar. Die CSS Basis ist ein alter Stylishcode, der aus welchen  Gründen auch immer bis jetzt auch nur über Stylish im Firefox verarbeitet werden konnte. Wie der Name unschwer erkennen lässt, werden mit diesem Skript die Scrollbars im Firefox ausgeblendet.|8 (ja)
 9 (ja)|
-|76|15|"IeView":https://github.com/ardiman/userChrome.js/tree/master/ieview|Öffnet über das Kontextmenü die aktuelle Seite/den Link im Internet Explorer.|8 (ja)
+|76|114|"History Appbutton":https://github.com/ardiman/userChrome.js/tree/master/historyappbutton|Beim aktivierten Appbutton bekommt der Firefox auf der rechten Seite der Titlebar einen Chronik Appbutton mit dem entsprechenden Menüpopup spendiert.|8 (ja)
 9 (ja)|
-|77|154|"Image Block":https://github.com/ardiman/userChrome.js/tree/master/imageblock|Aus code-technischen Gründen gibt es im Gegenzug zum Addon hier nur einen Button in der Menüleiste, mit dem man alle auf einer Seite sich befindlichen Bilder/Grafiken blockieren und wieder freigeben kann.|8 (ja)
+|77|139|"History Disable Button":https://github.com/ardiman/userChrome.js/tree/master/historydisablebutton|Mit diesem Schloss-Button in der Menüleiste kann man die Chronik vorübergehend deaktivieren.|8 (ja)
 9 (ja)|
-|78|24|"ImageChangeSize":https://github.com/ardiman/userChrome.js/tree/master/imagechangesize|Bietet eine Möglichkeit, vorhandene Webbilder aus dem Kontextmenü heraus in ihrer Grösse zu verändern.|8 (ja)
+|78|15|"IeView":https://github.com/ardiman/userChrome.js/tree/master/ieview|Öffnet über das Kontextmenü die aktuelle Seite/den Link im Internet Explorer.|8 (ja)
 9 (ja)|
-|79|109|"IME-Colors":https://github.com/ardiman/userChrome.js/tree/master/imecolors|Mit dem Skript werden alle Firefox -und Web-Eingabeleisten bei aktivierter Leiste optisch so eingefärbt, wie die seitlichen Bereiche der about:home (Google-Firefox-Startseite).|8 (ja)
+|79|154|"Image Block":https://github.com/ardiman/userChrome.js/tree/master/imageblock|Aus code-technischen Gründen gibt es im Gegenzug zum Addon hier nur einen Button in der Menüleiste, mit dem man alle auf einer Seite sich befindlichen Bilder/Grafiken blockieren und wieder freigeben kann.|8 (ja)
 9 (ja)|
-|80|189|"Inspect Element":https://github.com/ardiman/userChrome.js/tree/master/inspectelement|Ein Skript auf Basis der gleichnamigen Erweiterung quasi als Update zu "Popup Inspect" mit dem Unterschied, dass man hiermit alle Firefox- und Seitenelemente mit Shift + rechte Maustaste direkt im DOM Inspector öffnen kann.|8 (ja)
+|80|24|"ImageChangeSize":https://github.com/ardiman/userChrome.js/tree/master/imagechangesize|Bietet eine Möglichkeit, vorhandene Webbilder aus dem Kontextmenü heraus in ihrer Grösse zu verändern.|8 (ja)
 9 (ja)|
-|81|175|"Inspect Rules":https://github.com/ardiman/userChrome.js/tree/master/inspectrules|Ein Skript, mit dem man die CSS Regeln einer ganzen Seite, oder deren einzelnen Inhalte aus dem Kontextmenü heraus direkt im Quelltext Fenster an der richtigen Stelle aufrufen kann.|8 (ja)
+|81|109|"IME-Colors":https://github.com/ardiman/userChrome.js/tree/master/imecolors|Mit dem Skript werden alle Firefox -und Web-Eingabeleisten bei aktivierter Leiste optisch so eingefärbt, wie die seitlichen Bereiche der about:home (Google-Firefox-Startseite).|8 (ja)
 9 (ja)|
-|82|5|"InspectWindow":https://github.com/ardiman/userChrome.js/tree/master/inspectwindow|Fügt im Menü Extras einen Eintrag "Inspect a Window" ein, aus dem man sich im DOM Inspector das aktuelle Fenster/die aktuelle Seite anschauen kann.|8 (ja)
+|82|189|"Inspect Element":https://github.com/ardiman/userChrome.js/tree/master/inspectelement|Ein Skript auf Basis der gleichnamigen Erweiterung quasi als Update zu "Popup Inspect" mit dem Unterschied, dass man hiermit alle Firefox- und Seitenelemente mit Shift + rechte Maustaste direkt im DOM Inspector öffnen kann.|8 (ja)
 9 (ja)|
-|83|131|"IP Finger Prints":https://github.com/ardiman/userChrome.js/tree/master/ipfingerprints|Damit kann man sich die Lokalisierung der aktuellen Seite im neuen Tab anzeigen lassen. Wird diese Funktion auf der "about:home" Seite ausgelöst, wird die eigene IP lokalisiert. Zur Zeit wird dafür der Dienst von ip-adress.com genutzt.|8 (ja)
+|83|175|"Inspect Rules":https://github.com/ardiman/userChrome.js/tree/master/inspectrules|Ein Skript, mit dem man die CSS Regeln einer ganzen Seite, oder deren einzelnen Inhalte aus dem Kontextmenü heraus direkt im Quelltext Fenster an der richtigen Stelle aufrufen kann.|8 (ja)
 9 (ja)|
-|84|118|"JSOff":https://github.com/ardiman/userChrome.js/tree/master/jsoff|Es gibt einen neuen Button in der Status-/Addonbar, mit dem man JavaScript im Browser ein -und ausschalten kann.|8 (ja)
+|84|5|"InspectWindow":https://github.com/ardiman/userChrome.js/tree/master/inspectwindow|Fügt im Menü Extras einen Eintrag "Inspect a Window" ein, aus dem man sich im DOM Inspector das aktuelle Fenster/die aktuelle Seite anschauen kann.|8 (ja)
 9 (ja)|
-|85|155|"Key Config":https://github.com/ardiman/userChrome.js/tree/master/keyconfig|Skript mit einer Menge Hotkeys, die verschiedene Firefox-Funktionen aufrufen.|8 (ja)
+|85|131|"IP Finger Prints":https://github.com/ardiman/userChrome.js/tree/master/ipfingerprints|Damit kann man sich die Lokalisierung der aktuellen Seite im neuen Tab anzeigen lassen. Wird diese Funktion auf der "about:home" Seite ausgelöst, wird die eigene IP lokalisiert. Zur Zeit wird dafür der Dienst von ip-adress.com genutzt.|8 (ja)
 9 (ja)|
-|86|156|"keyconfig_Modoki":https://github.com/ardiman/userChrome.js/tree/master/keyconfig_modoki|Skript mit einer Menge Hotkeys, die verschiedene Firefox-Funktionen aufrufen.|8 (ja)
+|86|118|"JSOff":https://github.com/ardiman/userChrome.js/tree/master/jsoff|Es gibt einen neuen Button in der Status-/Addonbar, mit dem man JavaScript im Browser ein -und ausschalten kann.|8 (ja)
 9 (ja)|
-|87|101|"Link Locationbar Lite":https://github.com/ardiman/userChrome.js/tree/master/linklocationbarlite|Beim Befahren eines Links wird dessen Adresse rechts in der Urlbar angezeigt, nachdem deren Icons dafür temporär ausgeblendet werden.|8 (ja)
+|87|155|"Key Config":https://github.com/ardiman/userChrome.js/tree/master/keyconfig|Skript mit einer Menge Hotkeys, die verschiedene Firefox-Funktionen aufrufen.|8 (ja)
 9 (ja)|
-|88|138|"List Open Urls":https://github.com/ardiman/userChrome.js/tree/master/listopenurls|Hiermit werden aus dem "Extra"-Menü heraus entweder nur alle aktuellen Urls oder auch die Unterseiten daraus (Orientierung aus dem Vor-/Zurück Button) im Popup aufgelistet, die man dann z.B. für irgendwelche Zwecke kopieren kann.|8 (ja)
+|88|156|"keyconfig_Modoki":https://github.com/ardiman/userChrome.js/tree/master/keyconfig_modoki|Skript mit einer Menge Hotkeys, die verschiedene Firefox-Funktionen aufrufen.|8 (ja)
 9 (ja)|
-|89|121|"Live IP-Address":https://github.com/ardiman/userChrome.js/tree/master/liveipaddress|Zeigt die IP-Adresse in der Status-/Addonbar an. Die IP Anzeige besitzt ein Kontextmenü zum Aktualisieren und Setzen des Update-Intervalls. Das Intervall ist auf 16 Minuten voreingestellt. Im Menü "Extras" gibt es auch ein Menü dazu und die Möglichkeit die IP zu kopieren.|8 (ja)
+|89|101|"Link Locationbar Lite":https://github.com/ardiman/userChrome.js/tree/master/linklocationbarlite|Beim Befahren eines Links wird dessen Adresse rechts in der Urlbar angezeigt, nachdem deren Icons dafür temporär ausgeblendet werden.|8 (ja)
 9 (ja)|
-|90|133|"Locator":https://github.com/ardiman/userChrome.js/tree/master/locator|Damit kann man nach Orten etc. via Google Maps suchen lassen. Außerdem kann man einen festen Standardort festlegen, den man natürlich beliebig verändern kann. Wird kein Ort, Adresse, etc. zum Suchen markiert, sucht Google Maps nach dem Klick auf "Im Tab öffnen" den vorher festgelegten Standort.|8 (ja)
+|90|138|"List Open Urls":https://github.com/ardiman/userChrome.js/tree/master/listopenurls|Hiermit werden aus dem "Extra"-Menü heraus entweder nur alle aktuellen Urls oder auch die Unterseiten daraus (Orientierung aus dem Vor-/Zurück Button) im Popup aufgelistet, die man dann z.B. für irgendwelche Zwecke kopieren kann.|8 (ja)
 9 (ja)|
-|91|60|"Memory Monitor Mod":https://github.com/ardiman/userChrome.js/tree/master/memorymonitormod|Dieses Skript erstellt eine kleine Anzeige in der Statusbar, die über den momentanen Speicherverbrauch des Browsers informiert.|8 (ja)
+|91|121|"Live IP-Address":https://github.com/ardiman/userChrome.js/tree/master/liveipaddress|Zeigt die IP-Adresse in der Status-/Addonbar an. Die IP Anzeige besitzt ein Kontextmenü zum Aktualisieren und Setzen des Update-Intervalls. Das Intervall ist auf 16 Minuten voreingestellt. Im Menü "Extras" gibt es auch ein Menü dazu und die Möglichkeit die IP zu kopieren.|8 (ja)
 9 (ja)|
-|92|54|"Menubar in Context":https://github.com/ardiman/userChrome.js/tree/master/menubarincontext|Damit wird einfach die komplette Menüleiste entfernt und ganz oben als erstes ins Hauptkontextmenü gesetzt.|8 (ja)
+|92|133|"Locator":https://github.com/ardiman/userChrome.js/tree/master/locator|Damit kann man nach Orten etc. via Google Maps suchen lassen. Außerdem kann man einen festen Standardort festlegen, den man natürlich beliebig verändern kann. Wird kein Ort, Adresse, etc. zum Suchen markiert, sucht Google Maps nach dem Klick auf "Im Tab öffnen" den vorher festgelegten Standort.|8 (ja)
 9 (ja)|
-|93|180|"Middleclick_Undo Close Tab":https://github.com/ardiman/userChrome.js/tree/master/middleclick_undoclosetab|Mittelklick auf die Tableiste stellt mit diesem Skript den zuletzt geschlossenen Tab wieder her.|8 (ja)
+|93|60|"Memory Monitor Mod":https://github.com/ardiman/userChrome.js/tree/master/memorymonitormod|Dieses Skript erstellt eine kleine Anzeige in der Statusbar, die über den momentanen Speicherverbrauch des Browsers informiert.|8 (ja)
 9 (ja)|
-|94|17|"More Tools Menu":https://github.com/ardiman/userChrome.js/tree/master/moretoolsmenu|Erstellt ein zusätzliches Menü in der Menubar mit allem möglichen, was der Firefox noch so her gibt.|8 (ja)
+|94|54|"Menubar in Context":https://github.com/ardiman/userChrome.js/tree/master/menubarincontext|Damit wird einfach die komplette Menüleiste entfernt und ganz oben als erstes ins Hauptkontextmenü gesetzt.|8 (ja)
 9 (ja)|
-|95|176|"Mouse Gestures":https://github.com/ardiman/userChrome.js/tree/master/mousegestures|Dieses Skript ermöglicht die Benutzung von Mausgesten und erübrigt somit den Einsatz der üblichen Erweiterungen.|8 (ja)
+|95|180|"Middleclick_Undo Close Tab":https://github.com/ardiman/userChrome.js/tree/master/middleclick_undoclosetab|Mittelklick auf die Tableiste stellt mit diesem Skript den zuletzt geschlossenen Tab wieder her.|8 (ja)
 9 (ja)|
-|96|163|"Mouse Scroll":https://github.com/ardiman/userChrome.js/tree/master/mousescroll|Man berührt mit dem Mauszeiger kurz den Scrollbarbereich und die automatische Scrollfunktion mit der Mausbewegung ist aktiviert. Mit einem Rechtsklick erscheint ein "Javascript-Bild" neben dem Zeiger mit "Hoch und Runter".|8 (ja)
+|96|17|"More Tools Menu":https://github.com/ardiman/userChrome.js/tree/master/moretoolsmenu|Erstellt ein zusätzliches Menü in der Menubar mit allem möglichen, was der Firefox noch so her gibt.|8 (ja)
 9 (ja)|
-|97|172|"Movable Firefox Button":https://github.com/ardiman/userChrome.js/tree/master/movablefirefoxbutton|Der Appmenü-Button wird hiermit auf ein kleines Firefox-Icon reduziert und standardmäßig immer eingeblendet, egal ob die Menüleiste ein -oder ausgeblendet ist.|8 (ja)
+|97|176|"Mouse Gestures":https://github.com/ardiman/userChrome.js/tree/master/mousegestures|Dieses Skript ermöglicht die Benutzung von Mausgesten und erübrigt somit den Einsatz der üblichen Erweiterungen.|8 (ja)
 9 (ja)|
-|98|45|"Move Orange Button":https://github.com/ardiman/userChrome.js/tree/master/moveorangebutton|Der seit Firefox 4 bekannte Appbutton wird hiermit links neben der Urlbar in die Navbar verschoben.|8 (ja)
+|98|163|"Mouse Scroll":https://github.com/ardiman/userChrome.js/tree/master/mousescroll|Man berührt mit dem Mauszeiger kurz den Scrollbarbereich und die automatische Scrollfunktion mit der Mausbewegung ist aktiviert. Mit einem Rechtsklick erscheint ein "Javascript-Bild" neben dem Zeiger mit "Hoch und Runter".|8 (ja)
 9 (ja)|
-|99|188|"Multi Middle Click":https://github.com/ardiman/userChrome.js/tree/master/multimiddleclick|Mit diesem Skript wird das Mittelklick-Ereignis einiger Buttons angesprochen und mit neuen Funktionen versehen.|8 (ja)
+|99|172|"Movable Firefox Button":https://github.com/ardiman/userChrome.js/tree/master/movablefirefoxbutton|Der Appmenü-Button wird hiermit auf ein kleines Firefox-Icon reduziert und standardmäßig immer eingeblendet, egal ob die Menüleiste ein -oder ausgeblendet ist.|8 (ja)
 9 (ja)|
-|100|44|"NavBar In Bottom":https://github.com/ardiman/userChrome.js/tree/master/navbarinbottom|Hiermit wird die komplette Navbar einfach ganz nach unten verfrachtet.|8 (ja)
+|100|45|"Move Orange Button":https://github.com/ardiman/userChrome.js/tree/master/moveorangebutton|Der seit Firefox 4 bekannte Appbutton wird hiermit links neben der Urlbar in die Navbar verschoben.|8 (ja)
 9 (ja)|
-|101|125|"No Switch To Tab":https://github.com/ardiman/userChrome.js/tree/master/noswitchtotab|Seit Firefox-Version 4 (?) kann man aus dem Popup der Urlbar eine ausgewählte Seite nicht mehr wiederholt in einem neuen Tab öffnen, wenn diese bereits geöffnet ist. Der Firefox erkennt das und wechselt automatisch zu der bereits geöffneten Seite. Dieses Skript deaktiviert das Verhalten und behebt gleichzeitig einen damit verbundenen Bug.|8 (ja)
+|101|188|"Multi Middle Click":https://github.com/ardiman/userChrome.js/tree/master/multimiddleclick|Mit diesem Skript wird das Mittelklick-Ereignis einiger Buttons angesprochen und mit neuen Funktionen versehen.|8 (ja)
 9 (ja)|
-|102|16|"Open Chrome Folder":https://github.com/ardiman/userChrome.js/tree/master/openchromefolder|Der gleichnamige Eintrag im Menü "Extras" öffnet den Chromeordner.|8 (ja)
+|102|44|"NavBar In Bottom":https://github.com/ardiman/userChrome.js/tree/master/navbarinbottom|Hiermit wird die komplette Navbar einfach ganz nach unten verfrachtet.|8 (ja)
 9 (ja)|
-|103|135|"Open Download Folder_Button":https://github.com/ardiman/userChrome.js/tree/master/opendownloadfolderbutton|Mit diesem Skript kann man den Download Ordner über einen Button in der Navbar, hinter der Searchbar direkt öffnen.|8 (ja)
+|103|125|"No Switch To Tab":https://github.com/ardiman/userChrome.js/tree/master/noswitchtotab|Seit Firefox-Version 4 (?) kann man aus dem Popup der Urlbar eine ausgewählte Seite nicht mehr wiederholt in einem neuen Tab öffnen, wenn diese bereits geöffnet ist. Der Firefox erkennt das und wechselt automatisch zu der bereits geöffneten Seite. Dieses Skript deaktiviert das Verhalten und behebt gleichzeitig einen damit verbundenen Bug.|8 (ja)
 9 (ja)|
-|104|134|"Open Download Folder_DM":https://github.com/ardiman/userChrome.js/tree/master/opendownloadfolderdm|Hiermit bekommt der Download Manager einen Label-Button, mit dem man den Download Ordner direkt öffnen kann.|8 (ja)
+|104|16|"Open Chrome Folder":https://github.com/ardiman/userChrome.js/tree/master/openchromefolder|Der gleichnamige Eintrag im Menü "Extras" öffnet den Chromeordner.|8 (ja)
 9 (ja)|
-|105|105|"Open Library Context Menu":https://github.com/ardiman/userChrome.js/tree/master/openlibrarycontextmenu|Im Kontextmenü der Lesezeichen, egal ob Toolbar oder Menü, gibt es einen neuen Eintrag "Lesezeichen bearbeiten". Auf dessen Klick geht die Bibliothek direkt an der Stelle auf, wo sich das betreffende Lesezeichen befindet.|8 (ja)
+|105|135|"Open Download Folder_Button":https://github.com/ardiman/userChrome.js/tree/master/opendownloadfolderbutton|Mit diesem Skript kann man den Download Ordner über einen Button in der Navbar, hinter der Searchbar direkt öffnen.|8 (ja)
 9 (ja)|
-|106|81|"Open New Tab":https://github.com/ardiman/userChrome.js/tree/master/opennewtab|Damit kann man im Firefox so ziemlich alles (Urlbar, Searchbar, Bookmarks, Chronik, etc.) in neuen Tabs öffnen.|8 (ja)
+|106|134|"Open Download Folder_DM":https://github.com/ardiman/userChrome.js/tree/master/opendownloadfolderdm|Hiermit bekommt der Download Manager einen Label-Button, mit dem man den Download Ordner direkt öffnen kann.|8 (ja)
 9 (ja)|
-|107|123|"Open Profile Directory":https://github.com/ardiman/userChrome.js/tree/master/openprofiledirectory|Dieses Skript öffnet mit dem Hotkey "Alt + p" oder "AltGr + p" direkt den Profilordner.|8 (ja)
+|107|105|"Open Library Context Menu":https://github.com/ardiman/userChrome.js/tree/master/openlibrarycontextmenu|Im Kontextmenü der Lesezeichen, egal ob Toolbar oder Menü, gibt es einen neuen Eintrag "Lesezeichen bearbeiten". Auf dessen Klick geht die Bibliothek direkt an der Stelle auf, wo sich das betreffende Lesezeichen befindet.|8 (ja)
 9 (ja)|
-|108|185|"Open Search Notification":https://github.com/ardiman/userChrome.js/tree/master/opensearchnotification|Dieses Skript bringt auf Basis der gleichnamigen Erweiterung die optische (farbliche) Erkennung auf dem Searchbar Dropmarker eines sich auf einer Seite befindlichen Searchplugins (eine ehemalige Funktion früherer Firefoxversionen).|8 (ja)
+|108|81|"Open New Tab":https://github.com/ardiman/userChrome.js/tree/master/opennewtab|Damit kann man im Firefox so ziemlich alles (Urlbar, Searchbar, Bookmarks, Chronik, etc.) in neuen Tabs öffnen.|8 (ja)
 9 (ja)|
-|109|167|"OperaView":https://github.com/ardiman/userChrome.js/tree/master/operaview|Öffnet über das Kontextmenü die aktuelle Seite/den Link in Opera.|8 (ja)
+|109|123|"Open Profile Directory":https://github.com/ardiman/userChrome.js/tree/master/openprofiledirectory|Dieses Skript öffnet mit dem Hotkey "Alt + p" oder "AltGr + p" direkt den Profilordner.|8 (ja)
 9 (ja)|
-|110|59|"Options Menu":https://github.com/ardiman/userChrome.js/tree/master/optionsmenu|Es gibt einen neuen Menüpunkt unter "Extras", über dem man direkt an die Einstellungsoptionen aller installierten Add-ons, die diese haben, gelangt.|8 (ja)
+|110|185|"Open Search Notification":https://github.com/ardiman/userChrome.js/tree/master/opensearchnotification|Dieses Skript bringt auf Basis der gleichnamigen Erweiterung die optische (farbliche) Erkennung auf dem Searchbar Dropmarker eines sich auf einer Seite befindlichen Searchplugins (eine ehemalige Funktion früherer Firefoxversionen).|8 (ja)
 9 (ja)|
-|111|150|"Page Hacker":https://github.com/ardiman/userChrome.js/tree/master/pagehacker|Damit kann man nahezu die komplette Seite fast nach Belieben temporär z.B. für Screenshots, zum Drucken, etc. manipulieren/verändern/umgestalten.|8 (ja)
+|111|167|"OperaView":https://github.com/ardiman/userChrome.js/tree/master/operaview|Öffnet über das Kontextmenü die aktuelle Seite/den Link in Opera.|8 (ja)
 9 (ja)|
-|112|136|"Page Zoom Button":https://github.com/ardiman/userChrome.js/tree/master/pagezoombutton|Basiert auf der gleichnamigen Erweiterung, mit dem Unterschied, dass es hier nur einen Button in der Navbar, direkt hinter der Urlbar gibt, der alle Zoomfunktionen des Addons bereit stellt.|8 (ja)
+|112|59|"Options Menu":https://github.com/ardiman/userChrome.js/tree/master/optionsmenu|Es gibt einen neuen Menüpunkt unter "Extras", über dem man direkt an die Einstellungsoptionen aller installierten Add-ons, die diese haben, gelangt.|8 (ja)
 9 (ja)|
-|113|116|"Panel & Tab Download Button":https://github.com/ardiman/userChrome.js/tree/master/paneltabdownloadbutton|Mit diesem Skript gibt es einen neuen Button in der Navbar. Mit Linksklick öffnet sich der DM unterhalb des Buttons in einem Panel.|8 (ja)
+|113|150|"Page Hacker":https://github.com/ardiman/userChrome.js/tree/master/pagehacker|Damit kann man nahezu die komplette Seite fast nach Belieben temporär z.B. für Screenshots, zum Drucken, etc. manipulieren/verändern/umgestalten.|8 (ja)
 9 (ja)|
-|114|69|"Paste and Go in Forms":https://github.com/ardiman/userChrome.js/tree/master/pasteandgoinforms|Erzeugt einen neuen Kontetxmenüeintrag "Paste & Go" bzw. in der Urlbar "Einfügen und los".|8 (ja)
+|114|136|"Page Zoom Button":https://github.com/ardiman/userChrome.js/tree/master/pagezoombutton|Basiert auf der gleichnamigen Erweiterung, mit dem Unterschied, dass es hier nur einen Button in der Navbar, direkt hinter der Urlbar gibt, der alle Zoomfunktionen des Addons bereit stellt.|8 (ja)
 9 (ja)|
-|115|51|"Popup Inspect":https://github.com/ardiman/userChrome.js/tree/master/popupinspect|Dieses Skript nimmt sich die Browserbereiche vor, die man sonst immer mühsam im DOM Inspector suchen muss, nämlich alle Browserpopups.|8 (ja)
+|115|116|"Panel & Tab Download Button":https://github.com/ardiman/userChrome.js/tree/master/paneltabdownloadbutton|Mit diesem Skript gibt es einen neuen Button in der Navbar. Mit Linksklick öffnet sich der DM unterhalb des Buttons in einem Panel.|8 (ja)
 9 (ja)|
-|116|65|"Popup Translate":https://github.com/ardiman/userChrome.js/tree/master/popuptranslate|Hiermit bekommt das Extramenü ein neues Untermenü, in dem man die jeweilige Übersetzung auswählen kann. Man markiert den zu übersetzenden Text und mit einem Mittelklick startet die Übersetzung.|8 (ja)
+|116|69|"Paste and Go in Forms":https://github.com/ardiman/userChrome.js/tree/master/pasteandgoinforms|Erzeugt einen neuen Kontetxmenüeintrag "Paste & Go" bzw. in der Urlbar "Einfügen und los".|8 (ja)
 9 (ja)|
-|117|56|"Popup Url":https://github.com/ardiman/userChrome.js/tree/master/popupurl|Zeigt beim Mouseover die Zieladresse eines Links in einem Tooltip.|8 (ja)
+|117|51|"Popup Inspect":https://github.com/ardiman/userChrome.js/tree/master/popupinspect|Dieses Skript nimmt sich die Browserbereiche vor, die man sonst immer mühsam im DOM Inspector suchen muss, nämlich alle Browserpopups.|8 (ja)
 9 (ja)|
-|118|63|"Prefbuttons":https://github.com/ardiman/userChrome.js/tree/master/prefbuttons|Die kleinen Buttons für Ein-/Ausschalten von JavaScript, Bilder, Plugins, usw. sitzen mit diesem Skript unten mittig in einer eigenen Leiste.|8 (ja)
+|118|65|"Popup Translate":https://github.com/ardiman/userChrome.js/tree/master/popuptranslate|Hiermit bekommt das Extramenü ein neues Untermenü, in dem man die jeweilige Übersetzung auswählen kann. Man markiert den zu übersetzenden Text und mit einem Mittelklick startet die Übersetzung.|8 (ja)
 9 (ja)|
-|119|168|"Preferences Button":https://github.com/ardiman/userChrome.js/tree/master/preferencesbutton|Erstellt einen Button in der Menüleiste zum schnellen Zugriff auf die Firefox-Einstellungen.|8 (ja)
+|119|56|"Popup Url":https://github.com/ardiman/userChrome.js/tree/master/popupurl|Zeigt beim Mouseover die Zieladresse eines Links in einem Tooltip.|8 (ja)
 9 (ja)|
-|120|143|"Print Image":https://github.com/ardiman/userChrome.js/tree/master/printimage|Mit diesem Skript kann man Bilder direkt über/aus dem Kontextmenü heraus drucken.|8 (ja)
+|120|63|"Prefbuttons":https://github.com/ardiman/userChrome.js/tree/master/prefbuttons|Die kleinen Buttons für Ein-/Ausschalten von JavaScript, Bilder, Plugins, usw. sitzen mit diesem Skript unten mittig in einer eigenen Leiste.|8 (ja)
 9 (ja)|
-|121|99|"Print Preview":https://github.com/ardiman/userChrome.js/tree/master/printpreview|Basiert auf der fast gleichnamigen Erweiterung. Der Toolbarbutton befindet sich mit einer erneuerten Version des Skriptes rechts neben der Urlbar (früher orientierte sich das Skript am Home-Button).|8 (ja)
+|121|168|"Preferences Button":https://github.com/ardiman/userChrome.js/tree/master/preferencesbutton|Erstellt einen Button in der Menüleiste zum schnellen Zugriff auf die Firefox-Einstellungen.|8 (ja)
 9 (ja)|
-|122|158|"Privacy Protector":https://github.com/ardiman/userChrome.js/tree/master/privacyprotector|Für das Firefox-Popup, um die neueste Chronik und die anderen privaten Browserspuren zu löschen, gibt es mit dem Skript einen kleinen Button für den schnellen Zugriff in der Statusbar und einen neuen Eintrag "Neueste Chronik löschen" im Kontextmenü.|8 (ja)
+|122|143|"Print Image":https://github.com/ardiman/userChrome.js/tree/master/printimage|Mit diesem Skript kann man Bilder direkt über/aus dem Kontextmenü heraus drucken.|8 (ja)
 9 (ja)|
-|123|6|"Private Tool Menus":https://github.com/ardiman/userChrome.js/tree/master/privatetoolmenus|Fügt im Menü "Extras" die Einträge: Cookies, Passwörter und Zertifikate hinzu.|8 (ja)
+|123|99|"Print Preview":https://github.com/ardiman/userChrome.js/tree/master/printpreview|Basiert auf der fast gleichnamigen Erweiterung. Der Toolbarbutton befindet sich mit einer erneuerten Version des Skriptes rechts neben der Urlbar (früher orientierte sich das Skript am Home-Button).|8 (ja)
 9 (ja)|
-|124|66|"Prominent Domain":https://github.com/ardiman/userChrome.js/tree/master/prominentdomain|Mit diesem Skript wird die Hauptdomain der Adresse in der Urlbar farblich hervorgehoben.|8 (ja)
+|124|158|"Privacy Protector":https://github.com/ardiman/userChrome.js/tree/master/privacyprotector|Für das Firefox-Popup, um die neueste Chronik und die anderen privaten Browserspuren zu löschen, gibt es mit dem Skript einen kleinen Button für den schnellen Zugriff in der Statusbar und einen neuen Eintrag "Neueste Chronik löschen" im Kontextmenü.|8 (ja)
 9 (ja)|
-|125|141|"RAM Back":https://github.com/ardiman/userChrome.js/tree/master/ramback|Dieses Skript bringt einen Button in der Status-/Addonbar und einen Eintrag im "Extra" Menü mit, mit denen man den internen Firefoxspeicher freigeben/leeren kann.|8 (ja)
+|125|6|"Private Tool Menus":https://github.com/ardiman/userChrome.js/tree/master/privatetoolmenus|Fügt im Menü "Extras" die Einträge: Cookies, Passwörter und Zertifikate hinzu.|8 (ja)
 9 (ja)|
-|126|74|"Read Later":https://github.com/ardiman/userChrome.js/tree/master/readlater|Im Kontextmenü gibts einen neuen Eintrag "Lesen Sie das später". Mit einem Klick drauf wird die Seite, Link, was auch immer, gespeichert.|8 (ja)
+|126|66|"Prominent Domain":https://github.com/ardiman/userChrome.js/tree/master/prominentdomain|Mit diesem Skript wird die Hauptdomain der Adresse in der Urlbar farblich hervorgehoben.|8 (ja)
 9 (ja)|
-|127|104|"Recently Closed Tabs By Right Click":https://github.com/ardiman/userChrome.js/tree/master/recentlyclosedtabsbyrightclick|Hiermit wird beim Rechtsklick in der Tabbar die Tabchronik der zuletzt geschlossenen Tabs angezeigt.|8 (ja)
+|127|141|"RAM Back":https://github.com/ardiman/userChrome.js/tree/master/ramback|Dieses Skript bringt einen Button in der Status-/Addonbar und einen Eintrag im "Extra" Menü mit, mit denen man den internen Firefoxspeicher freigeben/leeren kann.|8 (ja)
 9 (ja)|
-|128|103|"Recently Closed Tabs In Context":https://github.com/ardiman/userChrome.js/tree/master/recentlyclosedtabsincontext|Eine schöne Möglichkeit sich die geschlossenen Tabs im Hauptkontextmenü anzeigen zu lassen, wo man sie dann natürlich auch wiederherstellen kann.|8 (ja)
+|128|74|"Read Later":https://github.com/ardiman/userChrome.js/tree/master/readlater|Im Kontextmenü gibts einen neuen Eintrag "Lesen Sie das später". Mit einem Klick drauf wird die Seite, Link, was auch immer, gespeichert.|8 (ja)
 9 (ja)|
-|129|187|"Refresh Livemark":https://github.com/ardiman/userChrome.js/tree/master/refreshlivemark|Mit einem Klick auf einen Ordner mit dynamischen Lesezeichen in der Toolbar und dem Lesezeichen Menü werden diese automatisch neu geladen.|8 (ja)
+|129|104|"Recently Closed Tabs By Right Click":https://github.com/ardiman/userChrome.js/tree/master/recentlyclosedtabsbyrightclick|Hiermit wird beim Rechtsklick in der Tabbar die Tabchronik der zuletzt geschlossenen Tabs angezeigt.|8 (ja)
 9 (ja)|
-|130|78|"Related Sites Search":https://github.com/ardiman/userChrome.js/tree/master/relatedsitessearch|Das Skript bringt eine etwas andere, oder besser gesagt eine zusätzliche Suche/Suchmöglichkeit mit sich.|8 (ja)
+|130|103|"Recently Closed Tabs In Context":https://github.com/ardiman/userChrome.js/tree/master/recentlyclosedtabsincontext|Eine schöne Möglichkeit sich die geschlossenen Tabs im Hauptkontextmenü anzeigen zu lassen, wo man sie dann natürlich auch wiederherstellen kann.|8 (ja)
 9 (ja)|
-|131|119|"Reliby":https://github.com/ardiman/userChrome.js/tree/master/reliby|Das Lesezeichenmenü in der Menüleiste bekommt einen neuen Eintrag "Dynamische Lesezeichen aktualisieren".|8 (ja)
+|131|187|"Refresh Livemark":https://github.com/ardiman/userChrome.js/tree/master/refreshlivemark|Mit einem Klick auf einen Ordner mit dynamischen Lesezeichen in der Toolbar und dem Lesezeichen Menü werden diese automatisch neu geladen.|8 (ja)
 9 (ja)|
-|132|57|"Reload Image in Context":https://github.com/ardiman/userChrome.js/tree/master/reloadimageincontext|Erzeugt einen neuen Kontetxmenüeintrag "Grafik neu laden". Damit lässt sich also gezielt ein einzelnes Bild neu laden.|8 (ja)
+|132|78|"Related Sites Search":https://github.com/ardiman/userChrome.js/tree/master/relatedsitessearch|Das Skript bringt eine etwas andere, oder besser gesagt eine zusätzliche Suche/Suchmöglichkeit mit sich.|8 (ja)
 9 (ja)|
-|133|72|"Remove Selection":https://github.com/ardiman/userChrome.js/tree/master/removeselection|Erzeugt einen neuen Kontetxmenüeintrag "Auswahl löschen". Alles, was auf einer Seite markiert wird, wird damit temporär gelöscht.|8 (ja)
+|133|119|"Reliby":https://github.com/ardiman/userChrome.js/tree/master/reliby|Das Lesezeichenmenü in der Menüleiste bekommt einen neuen Eintrag "Dynamische Lesezeichen aktualisieren".|8 (ja)
 9 (ja)|
-|134|127|"Remove Site Cookies":https://github.com/ardiman/userChrome.js/tree/master/removesitecookies|Dieses Skript auf Addonbasis bringt einen neuen Button in der Status-/Addonbar und einen neuen Eintrag im Hauptkontextmenü mit. Damit kann man sofort die Cookies der aktuellen Seite löschen.|8 (ja)
+|134|57|"Reload Image in Context":https://github.com/ardiman/userChrome.js/tree/master/reloadimageincontext|Erzeugt einen neuen Kontetxmenüeintrag "Grafik neu laden". Damit lässt sich also gezielt ein einzelnes Bild neu laden.|8 (ja)
 9 (ja)|
-|135|137|"Restart Firefox":https://github.com/ardiman/userChrome.js/tree/master/restartfirefox|Kombination aus verschiedenen Skripten. Hiermit kann der Firefox-Neustart via Menübarbutton, unter "Datei" in der Toolbar und im Appmenü durchgeführt werden.|8 (ja)
+|135|72|"Remove Selection":https://github.com/ardiman/userChrome.js/tree/master/removeselection|Erzeugt einen neuen Kontetxmenüeintrag "Auswahl löschen". Alles, was auf einer Seite markiert wird, wird damit temporär gelöscht.|8 (ja)
 9 (ja)|
-|136|82|"Restart Firefox Button":https://github.com/ardiman/userChrome.js/tree/master/restartfirefoxbutton|Ermöglicht Neustart des Firefox mittels Button in der Menubar.|8 (ja)
+|136|127|"Remove Site Cookies":https://github.com/ardiman/userChrome.js/tree/master/removesitecookies|Dieses Skript auf Addonbasis bringt einen neuen Button in der Status-/Addonbar und einen neuen Eintrag im Hauptkontextmenü mit. Damit kann man sofort die Cookies der aktuellen Seite löschen.|8 (ja)
 9 (ja)|
-|137|28|"Revert Titlebar":https://github.com/ardiman/userChrome.js/tree/master/reverttitlebar|Seit Firefox 4 gibt es u.a. einen Bug bei ausgeblendeter Menubar. Neben dem neuen Appmenu-Button erscheint kein aktueller Seitentitel, wie es in der "normalen" Titlebar der Fall ist. Dieses Skript behebt diesen Bug|8 (ja)
+|137|137|"Restart Firefox":https://github.com/ardiman/userChrome.js/tree/master/restartfirefox|Kombination aus verschiedenen Skripten. Hiermit kann der Firefox-Neustart via Menübarbutton, unter "Datei" in der Toolbar und im Appmenü durchgeführt werden.|8 (ja)
 9 (ja)|
-|138|169|"SafariView":https://github.com/ardiman/userChrome.js/tree/master/safariview|Öffnet über das Kontextmenü die aktuelle Seite/den Link in Safari.|8 (ja)
+|138|82|"Restart Firefox Button":https://github.com/ardiman/userChrome.js/tree/master/restartfirefoxbutton|Ermöglicht Neustart des Firefox mittels Button in der Menubar.|8 (ja)
 9 (ja)|
-|139|170|"Sanitize":https://github.com/ardiman/userChrome.js/tree/master/sanitize|Mit Hilfe dieses Skripts kann beim Löschen der Chronik etc. verhindert werden, unbeabsichtigt die Cookies, Formulareingaben oder die besuchten Seiten zu entfernen.|8 (ja)
+|139|28|"Revert Titlebar":https://github.com/ardiman/userChrome.js/tree/master/reverttitlebar|Seit Firefox 4 gibt es u.a. einen Bug bei ausgeblendeter Menubar. Neben dem neuen Appmenu-Button erscheint kein aktueller Seitentitel, wie es in der "normalen" Titlebar der Fall ist. Dieses Skript behebt diesen Bug|8 (ja)
 9 (ja)|
-|140|148|"Save And Open":https://github.com/ardiman/userChrome.js/tree/master/saveandopen|Dieses Skript verpasst dem Download-Dialog eine neue Funktion, das Geladene auf die Platte zu speichern und sofort automatisch auszuführen (ähnlich wie im Internet Explorer).|8 (ja)
+|140|169|"SafariView":https://github.com/ardiman/userChrome.js/tree/master/safariview|Öffnet über das Kontextmenü die aktuelle Seite/den Link in Safari.|8 (ja)
 9 (ja)|
-|141|146|"Save As":https://github.com/ardiman/userChrome.js/tree/master/saveas|Dieses Skript fügt dem Download-Popup eine neue Funktion als Label-Button hinzu ("Speichern als"). Dadurch wird das Windows Fenster zum Speichern auf der Platte manipuliert.|8 (ja)
+|141|170|"Sanitize":https://github.com/ardiman/userChrome.js/tree/master/sanitize|Mit Hilfe dieses Skripts kann beim Löschen der Chronik etc. verhindert werden, unbeabsichtigt die Cookies, Formulareingaben oder die besuchten Seiten zu entfernen.|8 (ja)
 9 (ja)|
-|142|38|"Save Folder":https://github.com/ardiman/userChrome.js/tree/master/savefolder|Mit diesem Skript kann man über das Haupt-Kontextmenü (als neues Untermenü) alles in  vorher selbst definierten Ordnern speichern.|8 (ja)
+|142|148|"Save And Open":https://github.com/ardiman/userChrome.js/tree/master/saveandopen|Dieses Skript verpasst dem Download-Dialog eine neue Funktion, das Geladene auf die Platte zu speichern und sofort automatisch auszuführen (ähnlich wie im Internet Explorer).|8 (ja)
 9 (ja)|
-|143|90|"Save Selection":https://github.com/ardiman/userChrome.js/tree/master/saveselection|Im Hauptkontextmenü erscheint ein neuer Eintrag "Auswahl kopieren". Wenn man damit den ausgewählten Test kopiert, geht automatisch das "Speicher unter" Popup auf, mit dem man das Kopierte als was auch immer (z.B. test.txt) speichern kann.|8 (ja)
+|143|146|"Save As":https://github.com/ardiman/userChrome.js/tree/master/saveas|Dieses Skript fügt dem Download-Popup eine neue Funktion als Label-Button hinzu ("Speichern als"). Dadurch wird das Windows Fenster zum Speichern auf der Platte manipuliert.|8 (ja)
 9 (ja)|
-|144|151|"SaveTo":https://github.com/ardiman/userChrome.js/tree/master/saveto|Hiermit bekommt das Download-Fenster einen neuen Label-Menübutton, mit dem man direkt mehrere selbst im Skript vorkonfigurierte Speicherorte auf der Platte zum Download wählen kann.|8 (ja)
+|144|38|"Save Folder":https://github.com/ardiman/userChrome.js/tree/master/savefolder|Mit diesem Skript kann man über das Haupt-Kontextmenü (als neues Untermenü) alles in  vorher selbst definierten Ordnern speichern.|8 (ja)
 9 (ja)|
-|145|83|"Search Button":https://github.com/ardiman/userChrome.js/tree/master/searchbutton|Neben der Searchbar erscheinen die vorhandenen Searchplugins als Buttons (je nach dem, welche und wie viele man davon als Name ganz oben im Skript selbst eingetragen hat).|8 (ja)
+|145|90|"Save Selection":https://github.com/ardiman/userChrome.js/tree/master/saveselection|Im Hauptkontextmenü erscheint ein neuer Eintrag "Auswahl kopieren". Wenn man damit den ausgewählten Test kopiert, geht automatisch das "Speicher unter" Popup auf, mit dem man das Kopierte als was auch immer (z.B. test.txt) speichern kann.|8 (ja)
 9 (ja)|
-|146|85|"Search Clipboard":https://github.com/ardiman/userChrome.js/tree/master/searchclipboard|Hiermit kann man das vorher Kopierte aus der Zwischenablage mit einem Mittelklick auf das Searchplugin-Icon in der Searchbar und die Searchplugins im Popupmenü der Searchbar übergeben und die Suche startet automatisch.|8 (ja)
+|146|151|"SaveTo":https://github.com/ardiman/userChrome.js/tree/master/saveto|Hiermit bekommt das Download-Fenster einen neuen Label-Menübutton, mit dem man direkt mehrere selbst im Skript vorkonfigurierte Speicherorte auf der Platte zum Download wählen kann.|8 (ja)
 9 (ja)|
-|147|153|"Search Similar Image":https://github.com/ardiman/userChrome.js/tree/master/searchsimilarimage|Dieses Skript ist quasi eine erweiterte Version des Skriptes "Google Image Search". Es ist allerdings etwas anders aufgebaut und wurde für den deutschen Benutzer angepasst.Die Suchergebnisse werden außerdem in neuen Tabs im Vordergrund geöffnet. Gesucht wird gleichzeitig bei "Google" und "Tineye", mittels Rechtsklick auf ein Bild über den Kontextmenü-Eintrag "Web-Bildersuche".|8 (ja)
+|147|83|"Search Button":https://github.com/ardiman/userChrome.js/tree/master/searchbutton|Neben der Searchbar erscheinen die vorhandenen Searchplugins als Buttons (je nach dem, welche und wie viele man davon als Name ganz oben im Skript selbst eingetragen hat).|8 (ja)
 9 (ja)|
-|148|84|"Set Current Profilename To Titlebar":https://github.com/ardiman/userChrome.js/tree/master/setcurrentprofilenametotitlebar|Der reine Profilname erscheint in der Titlebar.|8 (ja)
+|148|85|"Search Clipboard":https://github.com/ardiman/userChrome.js/tree/master/searchclipboard|Hiermit kann man das vorher Kopierte aus der Zwischenablage mit einem Mittelklick auf das Searchplugin-Icon in der Searchbar und die Searchplugins im Popupmenü der Searchbar übergeben und die Suche startet automatisch.|8 (ja)
 9 (ja)|
-|149|120|"Show My IP":https://github.com/ardiman/userChrome.js/tree/master/showmyip|Zeigt in der Status-/Addonbar die eigene IP-Adresse an. Bei einem Klick drauf wird die Anzeige aktualisiert.|8 (ja)
+|149|153|"Search Similar Image":https://github.com/ardiman/userChrome.js/tree/master/searchsimilarimage|Dieses Skript ist quasi eine erweiterte Version des Skriptes "Google Image Search". Es ist allerdings etwas anders aufgebaut und wurde für den deutschen Benutzer angepasst.Die Suchergebnisse werden außerdem in neuen Tabs im Vordergrund geöffnet. Gesucht wird gleichzeitig bei "Google" und "Tineye", mittels Rechtsklick auf ein Bild über den Kontextmenü-Eintrag "Web-Bildersuche".|8 (ja)
 9 (ja)|
-|150|126|"Show Password":https://github.com/ardiman/userChrome.js/tree/master/showpassword|Es gibt einen neuen Button in der Status-/Addonbar, mit dem man sich die eingegebene Passwörter (oder sofort während der Eingabe) im Klartext anzeigen lassen kann.|8 (ja)
+|150|84|"Set Current Profilename To Titlebar":https://github.com/ardiman/userChrome.js/tree/master/setcurrentprofilenametotitlebar|Der reine Profilname erscheint in der Titlebar.|8 (ja)
 9 (ja)|
-|151|91|"Sitemenu & Buttons":https://github.com/ardiman/userChrome.js/tree/master/sitemenuandbuttons|Mit diesem Skript bekommt man, je nach eigener Auswahl in der Skriptkonfiguration am Skriptbeginn, 2 neue Navbarbuttons inkl. einem Dropmarker (je nach Auswahl) und 3 neue feste Kontextmenüeintraege. Damit kann man in der Seitenhistorie je nach Wahl bis zu der Haupt-Domainseite sofort, oder in Einzelschritten zurück navigieren.|8 (ja)
+|151|120|"Show My IP":https://github.com/ardiman/userChrome.js/tree/master/showmyip|Zeigt in der Status-/Addonbar die eigene IP-Adresse an. Bei einem Klick drauf wird die Anzeige aktualisiert.|8 (ja)
 9 (ja)|
-|152|178|"SmartScrollbar_mod":https://github.com/ardiman/userChrome.js/tree/master/smartscrollbarmod|Reduziert die Scrollbar auf einen grünen Strich, horizontal wie vertikal. Farbe und Dicke sind natürlich änderbar.|8 (ja)
+|152|126|"Show Password":https://github.com/ardiman/userChrome.js/tree/master/showpassword|Es gibt einen neuen Button in der Status-/Addonbar, mit dem man sich die eingegebene Passwörter (oder sofort während der Eingabe) im Klartext anzeigen lassen kann.|8 (ja)
 9 (ja)|
-|153|173|"Speeddial_light":https://github.com/ardiman/userChrome.js/tree/master/speeddial_light|Ein Skript, anlehnend auf das fast gleichnamige Add-on. Öffnet man einen neuen Tab, lassen sich ausgewählte Webseiten direkt ansurfen.|8 (ja)
+|153|91|"Sitemenu & Buttons":https://github.com/ardiman/userChrome.js/tree/master/sitemenuandbuttons|Mit diesem Skript bekommt man, je nach eigener Auswahl in der Skriptkonfiguration am Skriptbeginn, 2 neue Navbarbuttons inkl. einem Dropmarker (je nach Auswahl) und 3 neue feste Kontextmenüeintraege. Damit kann man in der Seitenhistorie je nach Wahl bis zu der Haupt-Domainseite sofort, oder in Einzelschritten zurück navigieren.|8 (ja)
 9 (ja)|
-|154|73|"Spellcheck Everything":https://github.com/ardiman/userChrome.js/tree/master/spellcheckeverything|Hierbei wird unter Einbeziehung mind. eines Wörterbuches die Rechtschreibung der gesamten Seite geprüft und man kann, wie schon in den Textfeldern gewohnt, korrigieren.|8 (ja)
+|154|178|"SmartScrollbar_mod":https://github.com/ardiman/userChrome.js/tree/master/smartscrollbarmod|Reduziert die Scrollbar auf einen grünen Strich, horizontal wie vertikal. Farbe und Dicke sind natürlich änderbar.|8 (ja)
 9 (ja)|
-|155|171|"StatusBarClock":https://github.com/ardiman/userChrome.js/tree/master/statusbarclock|Zeigt eine Uhr in der Statusleiste  an, um 23:00 Uhr wird die Schriftfarbe der Uhr verändert.|8 (ja)
+|155|173|"Speeddial_light":https://github.com/ardiman/userChrome.js/tree/master/speeddial_light|Ein Skript, anlehnend auf das fast gleichnamige Add-on. Öffnet man einen neuen Tab, lassen sich ausgewählte Webseiten direkt ansurfen.|8 (ja)
 9 (ja)|
-|156|53|"Statusbar in Menubar":https://github.com/ardiman/userChrome.js/tree/master/statusbarinmenubar|Verschiebt die Statusbar in die Menubar, also ganz nach oben neben "Hilfe".|8 (ja)
+|156|73|"Spellcheck Everything":https://github.com/ardiman/userChrome.js/tree/master/spellcheckeverything|Hierbei wird unter Einbeziehung mind. eines Wörterbuches die Rechtschreibung der gesamten Seite geprüft und man kann, wie schon in den Textfeldern gewohnt, korrigieren.|8 (ja)
 9 (ja)|
-|157|36|"Statusbar in Navbar":https://github.com/ardiman/userChrome.js/tree/master/statusbarinnavbar|Verschiebt die Statusbar in die Navbar, also rechts neben die Searchbar.|8 (ja)
+|157|171|"StatusBarClock":https://github.com/ardiman/userChrome.js/tree/master/statusbarclock|Zeigt eine Uhr in der Statusleiste  an, um 23:00 Uhr wird die Schriftfarbe der Uhr verändert.|8 (ja)
 9 (ja)|
-|158|26|"StatusbarInURLBar":https://github.com/ardiman/userChrome.js/tree/master/statusbarinurlbar|Hierbei wird die Statusbar, bzw. deren Inhalt (z.B. verschiedene Addon-Buttons, die sich, oder man selber dort platzieren möchte) in die Urlbar verfrachtet.|8 (ja)
+|158|53|"Statusbar in Menubar":https://github.com/ardiman/userChrome.js/tree/master/statusbarinmenubar|Verschiebt die Statusbar in die Menubar, also ganz nach oben neben "Hilfe".|8 (ja)
 9 (ja)|
-|159|37|"Statusbar Left":https://github.com/ardiman/userChrome.js/tree/master/statusbarleft|Hiermit wird die winzige Statusbar von default rechts unten in die linke untere Ecke geschoben.|8 (nein)
+|159|36|"Statusbar in Navbar":https://github.com/ardiman/userChrome.js/tree/master/statusbarinnavbar|Verschiebt die Statusbar in die Navbar, also rechts neben die Searchbar.|8 (ja)
+9 (ja)|
+|160|26|"StatusbarInURLBar":https://github.com/ardiman/userChrome.js/tree/master/statusbarinurlbar|Hierbei wird die Statusbar, bzw. deren Inhalt (z.B. verschiedene Addon-Buttons, die sich, oder man selber dort platzieren möchte) in die Urlbar verfrachtet.|8 (ja)
+9 (ja)|
+|161|37|"Statusbar Left":https://github.com/ardiman/userChrome.js/tree/master/statusbarleft|Hiermit wird die winzige Statusbar von default rechts unten in die linke untere Ecke geschoben.|8 (nein)
 9 (nein)|
-|160|50|"Statusbar Privat Menu":https://github.com/ardiman/userChrome.js/tree/master/statusbarprivatmenu|Erstellt in der Statusbar einen neuen Menübutton mit 3 Funktionen.|8 (ja)
+|162|50|"Statusbar Privat Menu":https://github.com/ardiman/userChrome.js/tree/master/statusbarprivatmenu|Erstellt in der Statusbar einen neuen Menübutton mit 3 Funktionen.|8 (ja)
 9 (ja)|
-|161|31|"Statusbar Zoom Panel":https://github.com/ardiman/userChrome.js/tree/master/statusbarzoompanel|Ein deutlich ausgedehntes Popupmenü für die Zoom Einstellungen.|8 (ja)
+|163|31|"Statusbar Zoom Panel":https://github.com/ardiman/userChrome.js/tree/master/statusbarzoompanel|Ein deutlich ausgedehntes Popupmenü für die Zoom Einstellungen.|8 (ja)
 9 (ja)|
-|162|149|"Store Tab":https://github.com/ardiman/userChrome.js/tree/master/storetab|Mit diesem Skript gibt es einen neuen Menübutton rechts neben der Urlbar, mit dem man die letzten besuchten Tabs mit einem Klick speichern und wiederherstellen kann.|8 (ja)
+|164|149|"Store Tab":https://github.com/ardiman/userChrome.js/tree/master/storetab|Mit diesem Skript gibt es einen neuen Menübutton rechts neben der Urlbar, mit dem man die letzten besuchten Tabs mit einem Klick speichern und wiederherstellen kann.|8 (ja)
 9 (ja)|
-|163|117|"SupportMozilla":https://github.com/ardiman/userChrome.js/tree/master/supportmozilla|Das Skript ermöglicht wie früher über die F1-Taste den Mozilla Support (Firefox Hilfe) im neuen Tab zu erreichen. Darüberhinaus gibt es einen neuen Kontextmenü-Eintrag "Suche in Firefox Hilfe".|8 (ja)
+|165|117|"SupportMozilla":https://github.com/ardiman/userChrome.js/tree/master/supportmozilla|Das Skript ermöglicht wie früher über die F1-Taste den Mozilla Support (Firefox Hilfe) im neuen Tab zu erreichen. Darüberhinaus gibt es einen neuen Kontextmenü-Eintrag "Suche in Firefox Hilfe".|8 (ja)
 9 (ja)|
-|164|130|"Switch Private Browsing":https://github.com/ardiman/userChrome.js/tree/master/switchprivatebrowsing|Das Skript bringt einen Button samt Tooltip in der Status-/Addonbar mit, mit dem man den privaten Modus starten kann.|8 (ja)
+|166|130|"Switch Private Browsing":https://github.com/ardiman/userChrome.js/tree/master/switchprivatebrowsing|Das Skript bringt einen Button samt Tooltip in der Status-/Addonbar mit, mit dem man den privaten Modus starten kann.|8 (ja)
 9 (ja)|
-|165|174|"Tabbar at bottom":https://github.com/ardiman/userChrome.js/tree/master/tabbaratbottom|Mit diesem Skript wird die Tableiste von oben nach unten verlagert.|8 (ja)
+|167|174|"Tabbar at bottom":https://github.com/ardiman/userChrome.js/tree/master/tabbaratbottom|Mit diesem Skript wird die Tableiste von oben nach unten verlagert.|8 (ja)
 9 (ja)|
-|166|177|"Tab Focus":https://github.com/ardiman/userChrome.js/tree/master/tabfocus|Diese Skript holt beim Befahren eines Tabs mit der Maus den Tab mit kurzer Verzögerung ohne weitere Aktion (also ohne Klick) in den Vordergrund.|8 (ja)
+|168|177|"Tab Focus":https://github.com/ardiman/userChrome.js/tree/master/tabfocus|Diese Skript holt beim Befahren eines Tabs mit der Maus den Tab mit kurzer Verzögerung ohne weitere Aktion (also ohne Klick) in den Vordergrund.|8 (ja)
 9 (ja)|
-|167|92|"Tab Number":https://github.com/ardiman/userChrome.js/tree/master/tabnumber|Hiermit werden die Tabs in ihrer Reihenfolge nummeriert.|8 (ja)
+|169|197|"Tab Lock Lite":https://github.com/ardiman/userChrome.js/tree/master/tablocklite|Das Tab-Kontextmenü bekommt mit diesem Skript einen neuen Eintrag "Diesen Tab sperren".|8 (ja)
 9 (ja)|
-|168|191|"Tab Plus":https://github.com/ardiman/userChrome.js/tree/master/tabplus|Dieses Skript vereint das Öffnen von einigen "Sachen"  (history, bookmarklets, home, search etc.) im neuen Tab.|8 (ja)
+|170|92|"Tab Number":https://github.com/ardiman/userChrome.js/tree/master/tabnumber|Hiermit werden die Tabs in ihrer Reihenfolge nummeriert.|8 (ja)
 9 (ja)|
-|169|79|"Tabs in Titlebar":https://github.com/ardiman/userChrome.js/tree/master/tabsintitlebar|Tabs ganz oben in der Titlebar inkl. Appmenü. Dabei bleibt die Menüleiste unangetastet.|8 (ja)
+|171|191|"Tab Plus":https://github.com/ardiman/userChrome.js/tree/master/tabplus|Dieses Skript vereint das Öffnen von einigen "Sachen"  (history, bookmarklets, home, search etc.) im neuen Tab.|8 (ja)
 9 (ja)|
-|170|47|"Titlebarbuttons on Tabbar":https://github.com/ardiman/userChrome.js/tree/master/titlebarbuttonsontabbar|Beim aktivierten Appmenü werden die Windowsbuttons aus der Titlebar rechts in die Tabbar eingebaut.|8 (ja)
+|172|198|"Tab Protect_mod":https://github.com/ardiman/userChrome.js/tree/master/tabprotect_mod|Das Tab-Kontextmenü bekommt mit diesem Skript einen neuen Eintrag "Diesen Tab schützen", womit dieser Tab geschützt werden kann.|8 (ja)
 9 (ja)|
-|171|97|"Toggle FindBar":https://github.com/ardiman/userChrome.js/tree/master/togglefindbar|Durch einen Klick mit der rechten Maustaste auf das Lupensymbol in der Searchbar wird die Findbar geöffnet. Beim wiederholten Klick wieder geschlossen.|8 (ja)
+|173|79|"Tabs in Titlebar":https://github.com/ardiman/userChrome.js/tree/master/tabsintitlebar|Tabs ganz oben in der Titlebar inkl. Appmenü. Dabei bleibt die Menüleiste unangetastet.|8 (ja)
 9 (ja)|
-|172|34|"UA Changer":https://github.com/ardiman/userChrome.js/tree/master/uachanger|Wie User Agent Switcher Lite, nur mit kleinerer Auswahl und als umschaltbare Menübuttons in der Statusbar.|8 (ja)
+|174|47|"Titlebarbuttons on Tabbar":https://github.com/ardiman/userChrome.js/tree/master/titlebarbuttonsontabbar|Beim aktivierten Appmenü werden die Windowsbuttons aus der Titlebar rechts in die Tabbar eingebaut.|8 (ja)
 9 (ja)|
-|173|7|"Uhrzeit+Datum in Titlebar":https://github.com/ardiman/userChrome.js/tree/master/uhrunddatumintitlebar|Kann z.B. um Profilname erweitert werden. Funktioniert nur bei eingeblendeter Menüleiste.|8 (ja)
+|175|97|"Toggle FindBar":https://github.com/ardiman/userChrome.js/tree/master/togglefindbar|Durch einen Klick mit der rechten Maustaste auf das Lupensymbol in der Searchbar wird die Findbar geöffnet. Beim wiederholten Klick wieder geschlossen.|8 (ja)
 9 (ja)|
-|174|107|"Undo Close Tab Button":https://github.com/ardiman/userChrome.js/tree/master/undoclosetabbutton|Es gibt einen neuen Toolbarbutton rechts neben der Urlbar, der mit Klick die kürzlich geschlossenen Tabs der Reihe nach wiederherstellt.|8 (ja)
+|176|34|"UA Changer":https://github.com/ardiman/userChrome.js/tree/master/uachanger|Wie User Agent Switcher Lite, nur mit kleinerer Auswahl und als umschaltbare Menübuttons in der Statusbar.|8 (ja)
 9 (ja)|
-|175|182|"Undo List In Tabmenu Too":https://github.com/ardiman/userChrome.js/tree/master/undolistintabmenutoo|Hiermit kann man sich im Hauptkontext -und Tabkontextmenü die Liste der geschlossenen Tabs und Fenster anzeigen lassen (und natürlich auch bedienen). Tabs und Fenster werden in 2 neuen separaten Menüeinträgen behandelt.|8 (ja)
+|177|7|"Uhrzeit+Datum in Titlebar":https://github.com/ardiman/userChrome.js/tree/master/uhrunddatumintitlebar|Kann z.B. um Profilname erweitert werden. Funktioniert nur bei eingeblendeter Menüleiste.|8 (ja)
 9 (ja)|
-|176|76|"Update Bookmark":https://github.com/ardiman/userChrome.js/tree/master/updatebookmark|Damit wird das Lesezeichen oder der ganze Ordner auf den aktuellen Stand der gegenwärtig geöffneten Seite gebracht.|8 (ja)
+|178|107|"Undo Close Tab Button":https://github.com/ardiman/userChrome.js/tree/master/undoclosetabbutton|Es gibt einen neuen Toolbarbutton rechts neben der Urlbar, der mit Klick die kürzlich geschlossenen Tabs der Reihe nach wiederherstellt.|8 (ja)
 9 (ja)|
-|177|193|"UrlAddonBar":https://github.com/ardiman/userChrome.js/tree/master/urladdonbar|Damit werden nicht nur die Buttons der Statusbar, sondern auch die der Addonbar ans rechte Ende der Urlbar gesetzt.|8 (ja)
+|179|182|"Undo List In Tabmenu Too":https://github.com/ardiman/userChrome.js/tree/master/undolistintabmenutoo|Hiermit kann man sich im Hauptkontext -und Tabkontextmenü die Liste der geschlossenen Tabs und Fenster anzeigen lassen (und natürlich auch bedienen). Tabs und Fenster werden in 2 neuen separaten Menüeinträgen behandelt.|8 (ja)
 9 (ja)|
-|178|39|"Urlbar mit grossem Menüpopup":https://github.com/ardiman/userChrome.js/tree/master/urlbarpopupgross|Das Drop Down Menü der Urlbar wird unter die Lesezeichenleiste gesetzt und erstreckt sich über die gesamte Browserbreite.|8 (ja)
+|180|76|"Update Bookmark":https://github.com/ardiman/userChrome.js/tree/master/updatebookmark|Damit wird das Lesezeichen oder der ganze Ordner auf den aktuellen Stand der gegenwärtig geöffneten Seite gebracht.|8 (ja)
 9 (ja)|
-|179|52|"Url-/Searchbar Auto Marker":https://github.com/ardiman/userChrome.js/tree/master/urlsearchbarmarker|Mit diesem Skript wird der Text der Urlbar beim Befahren mit dem Mauszeiger automatisch im Fokus markiert und der Search Plugin Name in der Searchbar beim Befahren mit Fokus automatisch entfernt.|8 (ja)
+|181|193|"UrlAddonBar":https://github.com/ardiman/userChrome.js/tree/master/urladdonbar|Damit werden nicht nur die Buttons der Statusbar, sondern auch die der Addonbar ans rechte Ende der Urlbar gesetzt.|8 (ja)
 9 (ja)|
-|180|33|"User Agent Switcher Lite":https://github.com/ardiman/userChrome.js/tree/master/useragentswitcherlite|Das Menü sitzt im Toolbarmenü "Extras". Skriptersatz für das Add-on "User Agent Switcher".|8 (ja)
+|182|39|"Urlbar mit grossem Menüpopup":https://github.com/ardiman/userChrome.js/tree/master/urlbarpopupgross|Das Drop Down Menü der Urlbar wird unter die Lesezeichenleiste gesetzt und erstreckt sich über die gesamte Browserbreite.|8 (ja)
 9 (ja)|
-|181|42|"User CSS Loader":https://github.com/ardiman/userChrome.js/tree/master/usercssloader|Das Skript ist in der Lage die userChrome.css, die userContent.css und das Add-on "Stylish" zusammen zu ersetzen.|8 (ja)
+|183|52|"Url-/Searchbar Auto Marker":https://github.com/ardiman/userChrome.js/tree/master/urlsearchbarmarker|Mit diesem Skript wird der Text der Urlbar beim Befahren mit dem Mauszeiger automatisch im Fokus markiert und der Search Plugin Name in der Searchbar beim Befahren mit Fokus automatisch entfernt.|8 (ja)
 9 (ja)|
-|182|43|"User Script Loader":https://github.com/ardiman/userChrome.js/tree/master/userscriptloader|Alle Greasemonkeyskripte des Ordners "UserScriptLoader" im Chromeverzeichnis werden von der Platte entweder einzeln, oder automatisch geladen.|8 (ja)
+|184|33|"User Agent Switcher Lite":https://github.com/ardiman/userChrome.js/tree/master/useragentswitcherlite|Das Menü sitzt im Toolbarmenü "Extras". Skriptersatz für das Add-on "User Agent Switcher".|8 (ja)
 9 (ja)|
-|183|27|"Vertical Toolbar":https://github.com/ardiman/userChrome.js/tree/master/verticaltoolbar|Das Skript erstellt eine neue zusätzliche vertikale Toolbar, mit vordefinierten, gängigen Menüpunkten.|8 (ja)
+|185|42|"User CSS Loader":https://github.com/ardiman/userChrome.js/tree/master/usercssloader|Das Skript ist in der Lage die userChrome.css, die userContent.css und das Add-on "Stylish" zusammen zu ersetzen.|8 (ja)
 9 (ja)|
-|184|25|"WebScreenShot":https://github.com/ardiman/userChrome.js/tree/master/webscreenshot|Ein neues Menü unter "Extras", mit dem man wunderbar alle möglichen Bereiche einer Webpage fotografieren kann.|8 (ja)
+|186|43|"User Script Loader":https://github.com/ardiman/userChrome.js/tree/master/userscriptloader|Alle Greasemonkeyskripte des Ordners "UserScriptLoader" im Chromeverzeichnis werden von der Platte entweder einzeln, oder automatisch geladen.|8 (ja)
 9 (ja)|
-|185|80|"Wetterfuchsbutton":https://github.com/ardiman/userChrome.js/tree/master/wetterfuchsbutton|Nach dem Browserstart gibt es in der Menubar einen kleinen Wetterbutton. Mit einem Linksklick auf den Button öffnet sich ein Menü mit Untermenüs mit einigen deutschen und europäischen Wetterkarten, sowie detaillierten aktuellen deutschen Wetterdaten und einer deutschen Wetterdatenkarte in 6 Tage-Vorschau|8 (ja)
+|187|27|"Vertical Toolbar":https://github.com/ardiman/userChrome.js/tree/master/verticaltoolbar|Das Skript erstellt eine neue zusätzliche vertikale Toolbar, mit vordefinierten, gängigen Menüpunkten.|8 (ja)
 9 (ja)|
-|186|48|"Window Controlbuttons on Tabbar":https://github.com/ardiman/userChrome.js/tree/master/windowcontrolbuttonsontabbar|Ähnlich wie "Titlebarbuttons on Tabbar". Hierbei werden die Windowsbuttons in der Titlebar aber belassen und zusätzliche kleinere rechts in die Tabbar eingebaut.|8 (ja)
+|188|25|"WebScreenShot":https://github.com/ardiman/userChrome.js/tree/master/webscreenshot|Ein neues Menü unter "Extras", mit dem man wunderbar alle möglichen Bereiche einer Webpage fotografieren kann.|8 (ja)
+9 (ja)|
+|189|80|"Wetterfuchsbutton":https://github.com/ardiman/userChrome.js/tree/master/wetterfuchsbutton|Nach dem Browserstart gibt es in der Menubar einen kleinen Wetterbutton. Mit einem Linksklick auf den Button öffnet sich ein Menü mit Untermenüs mit einigen deutschen und europäischen Wetterkarten, sowie detaillierten aktuellen deutschen Wetterdaten und einer deutschen Wetterdatenkarte in 6 Tage-Vorschau|8 (ja)
+9 (ja)|
+|190|48|"Window Controlbuttons on Tabbar":https://github.com/ardiman/userChrome.js/tree/master/windowcontrolbuttonsontabbar|Ähnlich wie "Titlebarbuttons on Tabbar". Hierbei werden die Windowsbuttons in der Titlebar aber belassen und zusätzliche kleinere rechts in die Tabbar eingebaut.|8 (ja)
 9 (ja)|
