@@ -25,7 +25,7 @@
 10 (ja)|
 |9|108|"Auto Contextmenu":https://github.com/ardiman/userChrome.js/tree/master/autocontextmenu|Beim Markieren von Wort/Text/Link auf Webseiten öffnet sich automatisch das Hauptkontextmenü.|8 (ja)
 9 (ja)
-10 (nein)|
+10 (ja)|
 |10|1|"AutoCopy":https://github.com/ardiman/userChrome.js/tree/master/autocopy|Mit der Maus markierter Text auf einer Webseite wird automatisch in die Zwischenablage übernommen.|8 (ja)
 9 (ja)
 10 (ja)|
@@ -61,7 +61,7 @@
 9 (ja)|
 |23|111|"Clearfield":https://github.com/ardiman/userChrome.js/tree/master/clearfield|Mit diesem Skript bekommt man im Kontextmenü einen neuen zusätzlichen Eintrag "Löschen X" dort, wo er auch immer benötigt wird.|8 (ja)
 9 (ja)
-10 (nein)|
+10 (ja)|
 |24|144|"Clear History":https://github.com/ardiman/userChrome.js/tree/master/clearhistory|Hiermit kann man mit einem neuen Eintrag im "Chronik" Menü die ganze Chronik löschen.|8 (ja)
 9 (ja)|
 |25|2|"Clear Search Term":https://github.com/ardiman/userChrome.js/tree/master/clearsearchterm|Löscht nach bestätigter Eingabe die Searchbar und wechselt auf das Standard-Searchplugin zurück.|8 (ja)
